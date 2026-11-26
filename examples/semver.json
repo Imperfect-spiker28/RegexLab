@@ -1,0 +1,16 @@
+{
+  "pattern": "^v(\\d+)\\.(\\d+)\\.(\\d+)$",
+  "cases": [
+    {
+      "name": "standard release tag",
+      "input": "v0.1.0",
+      "should_match": true,
+      "expected_groups": ["0", "1", "0"]
+    },
+    {
+      "name": "reject missing prefix",
+      "input": "0.1.0",
+      "should_match": false
+    }
+  ]
+}
