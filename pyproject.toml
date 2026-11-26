@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regexlab"
+version = "0.1.0"
+description = "Zero-dependency CLI regex tester, capture-group inspector, ReDoS risk checker, and batch fixture runner."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anwin CM", email = "Anwincm8@gmail.com" }]
+keywords = ["regex", "regular-expressions", "cli", "devtools", "testing", "security"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+regexlab = "regexlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
